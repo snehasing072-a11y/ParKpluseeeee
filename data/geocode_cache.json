@@ -1,0 +1,30 @@
+{
+  "pari chowk": {
+    "cached_at": 1795874218.959,
+    "data": {
+      "query": "Pari Chowk",
+      "display_name": "Pari Chowk, Sector 20, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+      "latitude": 28.465037,
+      "longitude": 77.511011,
+      "source": "nominatim",
+      "is_fallback": false,
+      "accuracy": "nominatim",
+      "cached": false,
+      "warning": null
+    }
+  },
+  "pari chowk, greater noida": {
+    "cached_at": 1795876749.595,
+    "data": {
+      "query": "Pari Chowk, Greater Noida",
+      "display_name": "Pari Chowk, Sector 20, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+      "latitude": 28.465037,
+      "longitude": 77.511011,
+      "source": "nominatim",
+      "is_fallback": false,
+      "accuracy": "nominatim",
+      "cached": false,
+      "warning": null
+    }
+  }
+}
